@@ -13,8 +13,6 @@ request.send();
 
 function showData(data) {
   data.map(({ title, image, category, price, description }) => {
-    console.log(item);
-
     loading.innerHTML = "";
     elList.innerHTML += `
     
